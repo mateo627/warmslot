@@ -1,0 +1,5 @@
+# Keep LF everywhere: the mutation proofs apply exact source edits,
+# and seapack hashes its own fixtures byte for byte.
+* text=auto eol=lf
+*.tar binary
+*.gz binary

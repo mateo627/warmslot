@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "warmslot"
+version = "0.1.0"
+description = "Deterministic warm test-stack snapshots and a crash-safe parallel N-slot lease manager. Standard library only."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Mateo Cafferata" }]
+requires-python = ">=3.11"
+dependencies = []
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Operating System :: MacOS",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Testing",
+]
+
+[project.scripts]
+warmslot = "warmslot.cli:main"
+
+[tool.setuptools]
+packages = ["warmslot"]
